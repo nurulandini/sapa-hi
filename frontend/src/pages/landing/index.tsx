@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import logoTapsel from "../../assets/logo/logo-tapsel.png";
 import logoBangkit from "../../assets/logo/sinergi-bangkit.png";
 import logoGaruda from "../../assets/logo/logo-garuda.png";
-import logoKemnaker from "../../assets/logo/logo-kemenaker.png";
+import logoKemnaker from "../../assets/logo/Logo-kemenaker.png";
 import logoBanggaMelayani from "../../assets/logo/bangga-melayani.png";
 
 import bupati from "../../assets/images/bupati.webp";
