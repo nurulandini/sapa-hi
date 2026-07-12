@@ -3,6 +3,9 @@ import { Link } from "react-router-dom";
 
 import logoTapsel from "../../assets/logo/logo-tapsel.png";
 import logoBangkit from "../../assets/logo/sinergi-bangkit.png";
+import logoGaruda from "../../assets/logo/logo-garuda.png";
+import logoKemnaker from "../../assets/logo/logo-kemenaker.png";
+import logoBanggaMelayani from "../../assets/logo/bangga-melayani.png";
 
 import bupati from "../../assets/images/bupati.webp";
 import wakil from "../../assets/images/wakil.webp";
@@ -32,27 +35,111 @@ export default function LandingPage() {
       <section className="relative min-h-screen flex flex-col">
         {/* HEADER */}
 
-        <header className="px-6 lg:px-10 py-6">
-          <div className="mx-auto flex max-w-7xl items-center justify-between">
-            <div className="flex items-center gap-3">
-              <img src={logoTapsel} alt="" className="h-12 md:h-16" />
+        <header className="px-6 py-6 lg:px-10">
+          {/* ===================== */}
+          {/* DESKTOP */}
+          {/* ===================== */}
+
+          <div className="mx-auto hidden max-w-7xl lg:grid grid-cols-3 items-center">
+            {/* LEFT */}
+
+            <div className="flex items-center gap-4">
+              <img
+                src={logoKemnaker}
+                alt="Kementerian Ketenagakerjaan"
+                className="h-12 w-auto"
+              />
+
+              <img
+                src={logoTapsel}
+                alt="Kabupaten Tapanuli Selatan"
+                className="h-14 w-auto"
+              />
 
               <div>
-                <h1 className="text-xl md:text-2xl font-bold">SAPA HI</h1>
+                <h1 className="text-2xl font-black tracking-tight">SAPA HI</h1>
 
-                <p className="text-xs md:text-sm text-slate-600">
+                <p className="text-sm text-slate-600">
                   Sarana Pengaduan Aspirasi Hubungan Industrial
                 </p>
               </div>
             </div>
 
-            <img src={logoBangkit} alt="" className="h-10 md:h-16" />
+            {/* CENTER */}
+
+            <div className="flex justify-center">
+              <img
+                src={logoGaruda}
+                alt="Garuda Indonesia"
+                className="h-20 w-auto drop-shadow-sm"
+              />
+            </div>
+
+            {/* RIGHT */}
+
+            <div className="flex items-center justify-end gap-5">
+              <img
+                src={logoBanggaMelayani}
+                alt="Bangga Melayani Bangsa"
+                className="h-12 w-auto"
+              />
+
+              <img
+                src={logoBangkit}
+                alt="Sinergi Bangkit"
+                className="h-12 w-auto"
+              />
+            </div>
+          </div>
+
+          {/* ===================== */}
+          {/* MOBILE */}
+          {/* ===================== */}
+
+          <div className="mx-auto max-w-sm lg:hidden">
+            {/* BARIS 1 */}
+
+            <div className="flex items-center justify-center gap-5">
+              <img
+                src={logoKemnaker}
+                alt="Kementerian Ketenagakerjaan"
+                className="h-9 w-auto"
+              />
+
+              <img
+                src={logoTapsel}
+                alt="Kabupaten Tapanuli Selatan"
+                className="h-10 w-auto"
+              />
+
+              <img
+                src={logoGaruda}
+                alt="Garuda Indonesia"
+                className="h-11 w-auto"
+              />
+            </div>
+
+            {/* BARIS 2 */}
+
+            <div className="mt-5 flex items-center justify-center gap-6">
+              <img
+                src={logoBanggaMelayani}
+                alt="Bangga Melayani Bangsa"
+                className="h-8 w-auto"
+              />
+
+              <img
+                src={logoBangkit}
+                alt="Sinergi Tapsel Bangkit"
+                className="h-10 w-auto"
+              />
+            </div>
           </div>
         </header>
 
         {/* HERO */}
 
-        <div className="flex-1 px-6 pb-16 pt-8 md:pt-10">
+        <div className="flex-1 px-6 pb-16 pt-4 md:pt-6">
           <div className="mx-auto grid max-w-7xl grid-cols-1 lg:grid-cols-2 gap-14 items-center">
             {/* LEFT */}
 
@@ -111,46 +198,61 @@ export default function LandingPage() {
 
               <div className="absolute w-72 h-72 sm:w-96 sm:h-96 lg:w-[520px] lg:h-[520px] rounded-full bg-gradient-to-br from-green-200/30 via-white to-red-200/30 blur-[90px]" />
 
-              <div className="relative flex items-end justify-center">
+              <div
+                className="relative flex justify-center items-end gap-2 sm:gap-4 md:gap-0"
+              >
                 {/* Bupati */}
 
                 <div className="relative z-20 flex flex-col items-center">
                   <img
                     src={bupati}
-                    alt=""
+                    alt="Bupati Tapanuli Selatan"
                     className="
-                    h-72
-                    sm:h-96
-                    md:h-[460px]
-                    lg:h-[560px]
-                    w-auto
-                    object-contain
-                    drop-shadow-[0_25px_60px_rgba(0,0,0,.25)]
+                      h-56
+                      sm:h-72
+                      md:h-[430px]
+                      lg:h-[560px]
+                      w-auto
+                      object-contain
+                      drop-shadow-[0_25px_60px_rgba(0,0,0,.25)]
                     "
                   />
 
                   <div
                     className="
-                    -mt-12
+                    -mt-8
+                    sm:-mt-10
                     md:-mt-14
+
                     relative
                     z-30
+
+                    w-36
+                    sm:w-48
+                    md:w-auto
+
                     rounded-2xl
                     border
                     border-white/70
                     bg-white/90
                     backdrop-blur-xl
-                    px-5
-                    py-3
+
+                    px-3
+                    py-2
+
+                    sm:px-5
+                    sm:py-3
+
                     shadow-[0_12px_30px_rgba(15,23,42,.12)]
+
                     text-center
                   "
                   >
-                    <p className="font-bold text-sm md:text-base">
+                    <p className="text-sm font-bold md:text-base">
                       Gus Irawan Pasaribu
                     </p>
 
-                    <p className="text-xs text-slate-500">
+                    <p className="text-[11px] text-slate-500">
                       Bupati Tapanuli Selatan
                     </p>
                   </div>
@@ -158,43 +260,69 @@ export default function LandingPage() {
 
                 {/* Wakil */}
 
-                <div className="relative -ml-8 sm:-ml-10 md:-ml-14 lg:-ml-16 flex flex-col items-center">
+                <div
+                  className="
+                  relative
+
+                  flex
+                  flex-col
+                  items-center
+
+                  md:-ml-14
+                  lg:-ml-16
+                "
+                >
                   <img
                     src={wakil}
-                    alt=""
+                    alt="Wakil Bupati"
                     className="
-                    h-72
-                    sm:h-96
-                    md:h-[460px]
-                    lg:h-[560px]
-                    w-auto
-                    object-contain
-                    drop-shadow-[0_25px_60px_rgba(0,0,0,.25)]
+                      h-56
+                      sm:h-72
+                      md:h-[430px]
+                      lg:h-[560px]
+                      w-auto
+                      object-contain
+                      drop-shadow-[0_25px_60px_rgba(15,23,42,.25)]
                     "
                   />
 
                   <div
                     className="
-                    -mt-12
-                    md:-mt-14
-                    relative
-                    z-20
-                    rounded-2xl
-                    border
-                    border-white/70
-                    bg-white/90
-                    backdrop-blur-xl
-                    px-5
-                    py-3
-                    shadow-[0_12px_30px_rgba(15,23,42,.12)]
-                    text-center
-                  "
+                      -mt-8
+                      sm:-mt-10
+                      md:-mt-14
+
+                      relative
+                      z-20
+
+                      w-36
+                      sm:w-48
+                      md:w-auto
+
+                      rounded-2xl
+                      border
+                      border-white/70
+                      bg-white/90
+                      backdrop-blur-xl
+
+                      px-3
+                      py-2
+
+                      sm:px-5
+                      sm:py-3
+
+                      shadow-[0_12px_30px_rgba(15,23,42,.12)]
+
+                      text-center
+                    "
                   >
-                    <p className="font-semibold text-sm md:text-base">
+                    <p className="text-sm font-semibold md:text-base">
                       Jafar Syahbuddin Ritonga
                     </p>
 
-                    <p className="text-xs text-slate-500">Wakil Bupati</p>
+                    <p className="text-[11px] text-slate-500">
+                      Wakil Bupati Tapanuli Selatan
+                    </p>
                   </div>
                 </div>
               </div>
