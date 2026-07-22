@@ -3,6 +3,7 @@ import {
  FileText,
   Clock3,
   CircleCheckBig,
+  Scale
 } from "lucide-react";
 
 import StatCard from "./StatCard";
@@ -29,7 +30,7 @@ export default function StatisticsSection({
         </p>
       </div>
 
-      <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-5">
 
         <StatCard
           title="Total Pengaduan"
@@ -57,6 +58,13 @@ export default function StatisticsSection({
           value={statistics?.status.kasusSelesai ?? 0}
           icon={<CircleCheckBig className="text-white" />}
           color="bg-green-600"
+        />
+
+        <StatCard
+          title="Lanjut Pengadilan"
+          value={statistics?.status.lanjutPengadilan ?? 0}
+          icon={<Scale className="text-white" />}
+          color="bg-purple-600"
         />
 
       </div>

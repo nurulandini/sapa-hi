@@ -32,6 +32,7 @@ export interface Statistics {
     pengaduanBaru: number;
     pengaduanDiproses: number;
     kasusSelesai: number;
+    lanjutPengadilan: number;
   };
 
   jenisPerselisihan: {

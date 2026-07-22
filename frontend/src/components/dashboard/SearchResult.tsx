@@ -52,6 +52,9 @@ function statusBadge(status: string) {
 
     case "Kasus Selesai":
       return "bg-green-100 text-green-700";
+    
+    case "Dilanjutkan ke Pengadilan Hubungan Industrial":
+      return "bg-purple-100 text-purple-700";
 
     default:
       return "bg-slate-100 text-slate-700";

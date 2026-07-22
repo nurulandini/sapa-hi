@@ -9,7 +9,7 @@ import {
   Bar,
   CartesianGrid,
   XAxis,
-  YAxis,
+  YAxis,  
 } from "recharts";
 
 import type { Statistics } from "../../types/complaint";
@@ -22,6 +22,7 @@ const STATUS_COLORS = [
   "#ef4444", // merah
   "#f59e0b", // kuning
   "#22c55e", // hijau
+  "#8b5cf6", // ungu
 ];
 
 export default function ChartsSection({ statistics }: Props) {
@@ -39,6 +40,10 @@ export default function ChartsSection({ statistics }: Props) {
     {
       name: "Selesai",
       value: statistics.status.kasusSelesai,
+    },
+    {
+      name: "Lanjut Pengadilan",
+      value: statistics.status.lanjutPengadilan,
     },
   ];
 
